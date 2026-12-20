@@ -9,6 +9,8 @@ Billing, stock, customer ledger, partners, expenses and reports in one clean Win
 
 ## Download
 
+[![Visit here for further details and download](https://img.shields.io/badge/Algora%20Desk-Visit%20here%20for%20further%20details%20and%20download-ea580c?style=for-the-badge)](https://algoracraft1.github.io/algora-download/)
+
 Get the latest Windows installer from the **[Releases](../../releases/latest)** page.
 Try every feature free for **15 days**.
 
