@@ -5,7 +5,7 @@ POINT OF SALE SOLUTIONS
 
 Billing, stock, customer ledger, partners, expenses and reports in one clean Windows app. Your shop data stays on your own PC, with optional backup and sync to your own Google Drive.
 
-**Current version: 2.0.5**
+**![Latest Release](https://img.shields.io/github/v/release/USERNAME/REPO_NAME?label=Current%20version&color=blue)**
 
 ## Download
 
