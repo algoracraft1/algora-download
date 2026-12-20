@@ -50,7 +50,7 @@ Plans and prices are on our website.
 
 ## Support
 
-- WhatsApp: +92 322 0351136
+- Email: support.algoradesk@gmail.com
 - TikTok: @algoracraft
 - Gulberg III, Lahore, Pakistan
 
